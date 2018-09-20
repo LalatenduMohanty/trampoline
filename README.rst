@@ -32,7 +32,7 @@ Traceback (most recent call last):
 RecursionError: maximum recursion depth exceeded in comparison
 
 This exhausts the stack when calling it with too large ``n``.
-Compare this with our trampoline version:
+Compare this with our trampolined version:
 
 >>> from trampoline import trampoline
 >>>
@@ -154,7 +154,7 @@ Traceback (most recent call last):
     raise Exception("I don't like this number")
 Exception: I don't like this number
 
-As seen in this example, event tracebacks are preserved, hiding no information
+As seen in this example, even tracebacks are preserved, hiding no information
 in error cases. There is just one additional stack frame of the ``trampoline``
 function for each generator-yield.
 
